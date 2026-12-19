@@ -1,6 +1,6 @@
 # Rigify & Motion Toolset (RiM)
 
-![Rigify & Motion Toolset (RiM)](docs/images/main_en.png)
+![Rigify & Motion Toolset (RiM)](https://raw.githubusercontent.com/tohawork/rigify-motion-toolset-docs/master/docs/images/main_en.png)
 
 English | [日本語](README.md)
 
@@ -46,14 +46,14 @@ You can also find the add-on by searching for "RiM".
 
 Open the Rigify & Motion Toolset entry in Edit > Preferences > Add-ons to turn each of the six tools on or off with its checkbox. No restart needed.
 
-![Tool list in Preferences](docs/images/preferences_en.png)
+![Tool list in Preferences](https://raw.githubusercontent.com/tohawork/rigify-motion-toolset-docs/master/docs/images/preferences_en.png)
 
 
 ## Tool Details
 
 ### 1. Rigify Setup (3D Viewport > Sidebar > RiM Setup)
 
-![RiM Setup](docs/images/setup_en.png)
+![RiM Setup](https://raw.githubusercontent.com/tohawork/rigify-motion-toolset-docs/master/docs/images/setup_en.png)
 
 Sets up a generated Rigify rig so it's easier to use with Unity and other game engines. Only the checked items are applied when you click "Run Setup".
 
@@ -77,7 +77,8 @@ Also included:
 
 ### 2. Rigify Picker (3D Viewport > Sidebar > RiM Picker)
 
-![RiM Picker](docs/images/picker_en.gif)
+![RiM Picker](https://raw.githubusercontent.com/tohawork/rigify-motion-toolset-docs/master/docs/images/picker_en.png)
+![RiM Picker](https://raw.githubusercontent.com/tohawork/rigify-motion-toolset-docs/master/docs/images/picker_en.gif)
 
 A bone picker for Rigify rigs. No setup needed: just select the armature and switch to Pose Mode to start using it. You can select and move bones with the picker even when they're hidden.
 
@@ -90,13 +91,13 @@ A bone picker for Rigify rigs. No setup needed: just select the armature and swi
 
 ### 3. Toolbar Transform (3D Viewport > below the Toolbar)
 
-![Toolbar Transform](docs/images/toolbar_transform_en.png)
+![Toolbar Transform](https://raw.githubusercontent.com/tohawork/rigify-motion-toolset-docs/master/docs/images/toolbar_transform_en.png)
 
 Shows the location, rotation and scale of the active bone (or object) below the Toolbar. You can check and edit values and locks while keeping the Sidebar on the RiM Picker tab.
 
 ### 4. Select Attributes (Graph Editor > Sidebar > RiM Tools)
 
-![Select Attributes](docs/images/select_attributes_en.png)
+![Select Attributes](https://raw.githubusercontent.com/tohawork/rigify-motion-toolset-docs/master/docs/images/select_attributes_en.png)
 
 Shows only the curves of the checked items (e.g. Rotation Y). It works much like Maya's Select Attributes.
 
@@ -107,7 +108,7 @@ Shows only the curves of the checked items (e.g. Rotation Y). It works much like
 
 ### 5. Slot Cleaner (Dope Sheet / NLA > Sidebar > RiM Tools)
 
-![Slot Cleaner](docs/images/slot_cleaner_en.png)
+![Slot Cleaner](https://raw.githubusercontent.com/tohawork/rigify-motion-toolset-docs/master/docs/images/slot_cleaner_en.png)
 
 Deletes unused "slots" left in an action.
 
@@ -117,7 +118,7 @@ Deletes unused "slots" left in an action.
 
 ### 6. Unlocked Transforms Keying Set (Shift+K in the 3D Viewport)
 
-![Unlocked Transforms](docs/images/unlocked_transforms_en.png)
+![Unlocked Transforms](https://raw.githubusercontent.com/tohawork/rigify-motion-toolset-docs/master/docs/images/unlocked_transforms_en.png)
 
 Keys only the unlocked channels of the selected bones' location, rotation and scale.
 

@@ -1,10 +1,10 @@
 # Rigify & Motion Toolset（RiM）
 
-![Rigify & Motion Toolset（RiM）](docs/images/main.png)
+![Rigify & Motion Toolset（RiM）](https://raw.githubusercontent.com/tohawork/rigify-motion-toolset-docs/master/docs/images/main.png)
 
 [English](README_en.md) | 日本語
 
-**主にRigifyでゲームモデル用のモーションを作るときに「ちょっと役立つ」機能を6つまとめたBlenderアドオンです。**
+**Rigifyでゲームモデル用のモーションを作るときに「ちょっと役立つ」機能を6つまとめたBlenderアドオンです。**
 
 Rigifyはアニメーション用の便利なリグですが、Unityなどのゲームエンジンで使うには回転モードやロック、ベンディボーンなど最初に整えておきたい設定がたくさんあります。
 RiMを使って初期設定すればRigifyリグをかんたんにゲームモデル向けの設定にできます。その後のモーション制作にちょっと役立つ機能も入っています。
@@ -45,14 +45,14 @@ RiMを使って初期設定すればRigifyリグをかんたんにゲームモ�
 
 「編集 → プリファレンス → アドオン」で Rigify & Motion Toolset の行を開くと、6つの機能をチェックで個別にON/OFFできます。再起動は不要です。
 
-![プリファレンスの機能一覧](docs/images/preferences.png)
+![プリファレンスの機能一覧](https://raw.githubusercontent.com/tohawork/rigify-motion-toolset-docs/master/docs/images/preferences.png)
 
 
 ## 機能の詳細
 
 ### 1. Rigify Setup（3Dビュー → サイドバー → RiM Setup）
 
-![RiM Setup](docs/images/setup.png)
+![RiM Setup](https://raw.githubusercontent.com/tohawork/rigify-motion-toolset-docs/master/docs/images/setup.png)
 
 Rigifyで生成したリグを、Unityなどのゲームエンジンで使いやすいように初期設定します。チェックを入れた項目だけが「初期設定を実行」で適用されます。
 
@@ -76,7 +76,8 @@ Rigifyで生成したリグを、Unityなどのゲームエンジンで使いや
 
 ### 2. Rigify Picker（3Dビュー → サイドバー → RiM Picker）
 
-![RiM Picker](docs/images/picker.gif)
+![RiM Picker](https://raw.githubusercontent.com/tohawork/rigify-motion-toolset-docs/master/docs/images/picker.png)
+![RiM Picker GIF](https://raw.githubusercontent.com/tohawork/rigify-motion-toolset-docs/master/docs/images/picker.gif)
 
 Rigifyリグ用のボーンピッカーです。セットアップ等が不要でアーマチュアを選択してポーズモードにするだけですぐに使用できます。ボーン非表示の状態でもピッカーを選択して動かせます。
 
@@ -89,13 +90,13 @@ Rigifyリグ用のボーンピッカーです。セットアップ等が不要�
 
 ### 3. Toolbar Transform（3Dビュー → ツールバーの下）
 
-![Toolbar Transform](docs/images/toolbar_transform.png)
+![Toolbar Transform](https://raw.githubusercontent.com/tohawork/rigify-motion-toolset-docs/master/docs/images/toolbar_transform.png)
 
 アクティブなボーン（またはオブジェクト）の位置・回転・スケールをツールバーの下に表示します。サイドバーを RiM Picker タブにしたまま、数値やロックを確認・入力できます。
 
 ### 4. Select Attributes（グラフエディター → サイドバー → RiM Tools）
 
-![Select Attributes](docs/images/select_attributes.png)
+![Select Attributes](https://raw.githubusercontent.com/tohawork/rigify-motion-toolset-docs/master/docs/images/select_attributes.png)
 
 チェックした項目（例：回転Y）のカーブだけを表示します。Mayaの Select Attributes に近い使い方ができます。
 
@@ -106,7 +107,7 @@ Rigifyリグ用のボーンピッカーです。セットアップ等が不要�
 
 ### 5. Slot Cleaner（ドープシート / NLA → サイドバー → RiM Tools）
 
-![Slot Cleaner](docs/images/slot_cleaner.png)
+![Slot Cleaner](https://raw.githubusercontent.com/tohawork/rigify-motion-toolset-docs/master/docs/images/slot_cleaner.png)
 
 アクションの中に残っている、使っていない「スロット」を削除します。
 
@@ -116,7 +117,7 @@ Rigifyリグ用のボーンピッカーです。セットアップ等が不要�
 
 ### 6. Unlocked Transforms キーイングセット（3Dビューで Shift＋K）
 
-![Unlocked Transforms](docs/images/unlocked_transforms.png)
+![Unlocked Transforms](https://raw.githubusercontent.com/tohawork/rigify-motion-toolset-docs/master/docs/images/unlocked_transforms.png)
 
 選択中のボーンの移動・回転・スケールのうち、ロックされていないトランスフォーム項目だけにキーを打ちます。
 
