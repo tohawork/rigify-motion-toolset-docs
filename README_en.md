@@ -135,6 +135,8 @@ This is a free tool I made for my own work, so I can't promise individual suppor
 
 GPL-3.0-or-later
 
-## Changelog
+## Author
 
-- **1.0.0**: First public release
+tohawork
+
+Website: https://tohawork.com/

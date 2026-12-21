@@ -134,6 +134,8 @@ Rigifyリグ用のボーンピッカーです。セットアップ等が不要�
 
 GPL-3.0-or-later
 
-## 更新履歴
+## 作者
 
-- **1.0.0**：初公開
+tohawork
+
+Webサイト: https://tohawork.com/
